@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Ecológico – Lúmina</title>
+
+<style>
+/* ===== ESTILOS GENERALES ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #a8f1d0, #91c7ff);
+    color: #222;
+}
+
+header {
+    background: rgba(255, 255, 255, 0.35);
+    padding: 25px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+h1 {
+    font-size: 40px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.banner {
+    text-align: center;
+    padding: 15px;
+    background: #d2ffe1;
+    border-bottom: 2px solid #9bd5bb;
+    font-size: 18px;
+}
+
+/* ===== ARTÍCULOS ===== */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 250px;
+    border-radius: 12px;
+    display: block;
+    margin: 10px auto;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+/* ===== RECURSOS ===== */
+.resources {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.resources h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.resource-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+}
+
+.resource-card img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.resource-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.resource-card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 18px;
+    background: #0066ff;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background: #004ccc;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Lúmina – Tecnología que Respira</h1>
+</header>
+
+<div class="banner">
+    ♻️ Cuidemos juntos el planeta con decisiones tecnológicas responsables.
+</div>
+
+<div class="container">
+
+    <!-- ===== ARTÍCULO 1 ===== -->
+    <div class="card">
+        <h2>🔌 ¿Tu cargador se rompió? ¡No lo tires, actualízalo!</h2>
+        <img src="https://picsum.photos/250/150?random=1">
+        <p>
+            Lúmina propone cargadores modulares con piezas intercambiables para extender su vida útil.
+            Así reducimos residuos electrónicos y ahorramos dinero.
+        </p>
+    </div>
+
+    <!-- ===== ARTÍCULO 2 ===== -->
+    <div class="card">
+        <h2>🌱 Innovación y sostenibilidad: una nueva era tecnológica</h2>
+        <img src="https://picsum.photos/250/150?random=2">
+        <p>
+            La tecnología sostenible deja de ser una opción y se convierte en una necesidad. 
+            Los componentes reutilizables y reparables están marcando el camino hacia un mejor futuro.
+        </p>
+    </div>
+
+    <!-- ===== ARTÍCULO 3 ===== -->
+    <div class="card">
+        <h2>♻️ Economía circular aplicada a dispositivos diarios</h2>
+        <img src="https://picsum.photos/250/150?random=3">
+        <p>
+            La economía circular busca que un producto nunca termine como basura.
+            Lúmina aplica este concepto a sus cargadores para lograr una vida útil casi infinita.
+        </p>
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!--   SECCIÓN RECURSOS       -->
+<!-- ========================= -->
+
+<section class="resources">
+    <h2>📚 Recursos</h2>
+    <p class="section-description">
+        Materiales adicionales para complementar tu experiencia con Lúmina.
+    </p>
+
+    <div class="resource-grid">
+
+        <!-- Recurso 1 -->
+        <div class="resource-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png">
+            <h3>Guía de Implementación</h3>
+            <p>Pasos simples y claros para comprender la modularidad de Lúmina.</p>
+            <a href="#" class="btn">Descargar PDF</a>
+        </div>
+
+        <!-- Recurso 2 -->
+        <div class="resource-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png">
+            <h3>Herramientas Recomendadas</h3>
+            <p>Apps y plataformas útiles para optimizar tu día a día.</p>
+            <a href="#" class="btn">Ver Herramientas</a>
+        </div>
+
+        <!-- Recurso 3 -->
+        <div class="resource-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2965/2965879.png">
+            <h3>Plantillas Descargables</h3>
+            <p>Formatos editables para organizar procesos y documentación.</p>
+            <a href="#" class="btn">Descargar Plantillas</a>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
